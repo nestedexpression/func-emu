@@ -1,6 +1,6 @@
 # func-emu
 
-Concrete function emulation for IDA. Windows x64, built on Flare-Emu and Unicorn.
+Function emulation for IDA. Windows x64, built on Flare-Emu and Unicorn.
 
 The idea is to test a function with useful inputs without having to reconstruct the entire process by hand. The script reads the function's prototype, call sites and decompiler output, builds a set of concrete cases and runs each case in a fresh emulator. For functions that need real runtime state, it can also replay memory and registers from a paused IDA debugger.
 
